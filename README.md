@@ -111,17 +111,11 @@ All simulated activity was authorized and conducted for educational purposes.
 
 ## Lab Evidence
 
-### Sysmon Installation and Verification
+![Sysmon Installation](screenshots/screenshots/sysmon-installation.png)
 
-![Sysmon Installation](screenshots/sysmon-installation.png)
+![Sysmon Configuration](screenshots/screenshots/sysmon-configuration.png)
 
-### Custom Sysmon Configuration
-
-![Sysmon Configuration](screenshots/sysmon-configuration.png)
-
-### Detection Validation Results
-
-![Detection Validation](screenshots/detection-validation.png)
+![Detection Validation](screenshots/screenshots/detection-validation.png)
 
 ## Technical Documentation
 
