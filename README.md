@@ -109,6 +109,26 @@ This project was completed in a personal Windows lab environment. The detection 
 
 All simulated activity was authorized and conducted for educational purposes.
 
+## Lab Evidence
+
+### Sysmon Installation and Verification
+
+![Sysmon Installation](screenshots/sysmon-installation.png)
+
+### Custom Sysmon Configuration
+
+![Sysmon Configuration](screenshots/sysmon-configuration.png)
+
+### Detection Validation Results
+
+![Detection Validation](screenshots/detection-validation.png)
+
+## Technical Documentation
+
+- [Sysmon Configuration](configurations/sysmon-config.xml)
+- [PowerShell Detection Script](detection-rules/Detect-SystemDiscovery.ps1)
+- [Incident Investigation Report](investigations/INC-001-system-discovery.md)
+
 ## Author
 
 Joshua Hernandez
